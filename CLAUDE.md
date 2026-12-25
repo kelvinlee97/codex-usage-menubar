@@ -84,3 +84,11 @@ README.md / LICENSE / PRIVACY.md
 - `dist/` still contains bundles from the pre-1.0 renames (`Codex Balance.app`, `Codex Usage.app`) alongside the current `Codex Usage Menubar.app` — only the last is current.
 - Sandboxing (Mac App Store) is unproven for this subprocess-launching architecture — do not add sandbox entitlements without first validating that a sandboxed build can discover/launch/talk to the user's Codex CLI.
 - The product includes an explicit unofficial/non-affiliation disclosure.
+
+## Principles
+
+Read the matching file before changing that area, and update it in the same PR when a principle changes. Items under "To confirm" are not settled: ask.
+
+- `docs/PRODUCT.md`: what is shown, wording, scope.
+- `docs/DESIGN.md`: menu bar label and popover.
+- `docs/SECURITY.md`: subprocess, credentials, network, logs, releases.
